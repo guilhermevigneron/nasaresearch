@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, catalog, or ADES astrometry, please cite this release."
+title: "Deep Dual-Filter Moving-Object Census of Roman Space Telescope Commissioning Dataset K"
+authors:
+  - family-names: Vigneron
+    given-names: Guilherme
+version: "1.0.0"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/guilhermevigneron/nasaresearch"
+keywords:
+  - "Nancy Grace Roman Space Telescope"
+  - "Kuiper Belt Objects"
+  - "Trans-Neptunian Objects"
+  - "Shift-and-Stack"
+  - "ADES Astrometry"
+  - "Commissioning Dataset K"

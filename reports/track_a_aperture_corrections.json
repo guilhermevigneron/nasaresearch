@@ -1,0 +1,125 @@
+{
+  "aperture_corrections_r2p5_to_r10": {
+    "F146": {
+      "n_stars": 404,
+      "ee_ratio_r10_over_r2p5": 1.2074,
+      "ee_ratio_mad": 0.0411,
+      "apcorr_mag": -0.2047,
+      "apcorr_mag_err": 0.037
+    },
+    "F106": {
+      "n_stars": 138,
+      "ee_ratio_r10_over_r2p5": 1.1727,
+      "ee_ratio_mad": 0.0351,
+      "apcorr_mag": -0.1729,
+      "apcorr_mag_err": 0.0325
+    },
+    "F158": {
+      "n_stars": 198,
+      "ee_ratio_r10_over_r2p5": 1.2221,
+      "ee_ratio_mad": 0.0435,
+      "apcorr_mag": -0.2178,
+      "apcorr_mag_err": 0.0387
+    }
+  },
+  "tracklet_total_photometry": [
+    {
+      "name": "Roman-K-wfi07-01",
+      "raw_r2p5_ab": {
+        "F146": 23.49,
+        "F106": 23.6,
+        "F158": 23.68
+      },
+      "total_ab": {
+        "F146": 23.29,
+        "F106": 23.43,
+        "F158": 23.46
+      },
+      "color_F106_minus_F158": -0.03
+    },
+    {
+      "name": "Roman-K-wfi04-01",
+      "raw_r2p5_ab": {
+        "F146": 25.43,
+        "F106": 25.12,
+        "F158": 25.26
+      },
+      "total_ab": {
+        "F146": 25.23,
+        "F106": 24.95,
+        "F158": 25.04
+      },
+      "color_F106_minus_F158": -0.09
+    },
+    {
+      "name": "Roman-K-wfi12-01",
+      "raw_r2p5_ab": {
+        "F146": 24.85,
+        "F106": 25.17,
+        "F158": 25.28
+      },
+      "total_ab": {
+        "F146": 24.65,
+        "F106": 25.0,
+        "F158": 25.06
+      },
+      "color_F106_minus_F158": -0.06
+    },
+    {
+      "name": "Roman-K-wfi02-01",
+      "raw_r2p5_ab": {
+        "F146": 25.05,
+        "F106": 25.0,
+        "F158": 25.05
+      },
+      "total_ab": {
+        "F146": 24.85,
+        "F106": 24.83,
+        "F158": 24.83
+      },
+      "color_F106_minus_F158": 0.0
+    },
+    {
+      "name": "Roman-K-wfi02-02",
+      "raw_r2p5_ab": {
+        "F146": 25.66,
+        "F106": 25.71,
+        "F158": 25.78
+      },
+      "total_ab": {
+        "F146": 25.46,
+        "F106": 25.54,
+        "F158": 25.56
+      },
+      "color_F106_minus_F158": -0.02
+    },
+    {
+      "name": "Roman-K-wfi02-03",
+      "raw_r2p5_ab": {
+        "F146": 24.8,
+        "F106": 24.79,
+        "F158": 24.97
+      },
+      "total_ab": {
+        "F146": 24.6,
+        "F106": 24.62,
+        "F158": 24.75
+      },
+      "color_F106_minus_F158": -0.13
+    },
+    {
+      "name": "Roman-K-wfi11-01",
+      "raw_r2p5_ab": {
+        "F146": 25.13,
+        "F106": 24.79,
+        "F158": 24.66
+      },
+      "total_ab": {
+        "F146": 24.93,
+        "F106": 24.62,
+        "F158": 24.44
+      },
+      "color_F106_minus_F158": 0.18
+    }
+  ]
+}

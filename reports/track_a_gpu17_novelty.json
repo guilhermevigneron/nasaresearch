@@ -1,0 +1,203 @@
+{
+  "fov_center": [
+    303.13,
+    -19.85
+  ],
+  "obs_time_utc": "2026-10-01T02:06:21.965Z",
+  "l2_earth_baseline_km": 1409861.2,
+  "n_jpl_second_pass_66arcmin_v25_5": 207,
+  "n_known_retrograde_in_fov": 3,
+  "known_retrograde_bodies": [
+    {
+      "name": "(2020 KO54)",
+      "vmag": "26.3",
+      "jpl_vx": -0.8953,
+      "jpl_vy": -0.3232,
+      "exact_roman_ra": 303.459589,
+      "exact_roman_dec": -19.981008,
+      "exact_roman_delta_au": 27.697,
+      "closest_kbo": "GPU-wfi08-01 (108.43\")",
+      "closest_vel_match_kbo": "GPU-wfi05-04 (280.24\", dv=0.008 \"/hr; possible short-arc orbit covariance match)"
+    },
+    {
+      "name": "(2003 GP51)",
+      "vmag": "27.9",
+      "jpl_vx": -2.502,
+      "jpl_vy": -1.661,
+      "exact_roman_ra": 303.399724,
+      "exact_roman_dec": -19.570351,
+      "exact_roman_delta_au": 2.91,
+      "closest_kbo": "GPU-wfi03-01 (844.52\")"
+    },
+    {
+      "name": "(2017 ER13)",
+      "vmag": "26.0",
+      "jpl_vx": -3.785,
+      "jpl_vy": 7.78,
+      "exact_roman_ra": 303.03308,
+      "exact_roman_dec": -20.195437,
+      "exact_roman_delta_au": 1.862,
+      "closest_kbo": "GPU-wfi01-08 (1003.35\")"
+    }
+  ],
+  "n_kbo_known_matches": 0,
+  "kbo_results": [
+    {
+      "id": "GPU-wfi01-08",
+      "f106_total_ab": 27.06,
+      "f158_total_ab": 26.45,
+      "dual_vx": -0.7453,
+      "dual_vy": -0.1498,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi03-01",
+      "f106_total_ab": 26.8,
+      "f158_total_ab": 26.52,
+      "dual_vx": -0.7727,
+      "dual_vy": -0.2076,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi05-02",
+      "f106_total_ab": 26.21,
+      "f158_total_ab": 26.13,
+      "dual_vx": -0.818,
+      "dual_vy": -0.1815,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi05-03",
+      "f106_total_ab": 26.1,
+      "f158_total_ab": 26.19,
+      "dual_vx": -0.8061,
+      "dual_vy": -0.2052,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi05-04",
+      "f106_total_ab": 26.36,
+      "f158_total_ab": 26.34,
+      "dual_vx": -0.8967,
+      "dual_vy": -0.2995,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi07-01",
+      "f106_total_ab": 25.22,
+      "f158_total_ab": 25.95,
+      "dual_vx": -0.7793,
+      "dual_vy": -0.1752,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi08-01",
+      "f106_total_ab": 23.79,
+      "f158_total_ab": 24.27,
+      "dual_vx": -0.7837,
+      "dual_vy": -0.1936,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi08-03",
+      "f106_total_ab": 27.71,
+      "f158_total_ab": 26.64,
+      "dual_vx": -0.7752,
+      "dual_vy": -0.1733,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi09-01",
+      "f106_total_ab": 26.87,
+      "f158_total_ab": 25.71,
+      "dual_vx": -0.7792,
+      "dual_vy": -0.1792,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi09-02",
+      "f106_total_ab": 25.81,
+      "f158_total_ab": 25.77,
+      "dual_vx": -0.8341,
+      "dual_vy": -0.185,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi12-01",
+      "f106_total_ab": 25.23,
+      "f158_total_ab": 25.61,
+      "dual_vx": -0.8786,
+      "dual_vy": -0.2997,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi12-02",
+      "f106_total_ab": 27.08,
+      "f158_total_ab": 26.89,
+      "dual_vx": -0.7822,
+      "dual_vy": -0.2076,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi12-03",
+      "f106_total_ab": 26.83,
+      "f158_total_ab": 26.97,
+      "dual_vx": -0.9921,
+      "dual_vy": 0.031,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi14-02",
+      "f106_total_ab": 26.53,
+      "f158_total_ab": 27.04,
+      "dual_vx": -0.544,
+      "dual_vy": -0.153,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi15-01",
+      "f106_total_ab": 25.85,
+      "f158_total_ab": 25.6,
+      "dual_vx": -0.7829,
+      "dual_vy": -0.2386,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi18-01",
+      "f106_total_ab": 26.72,
+      "f158_total_ab": 26.4,
+      "dual_vx": -0.6703,
+      "dual_vy": -0.201,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    },
+    {
+      "id": "GPU-wfi18-03",
+      "f106_total_ab": 27.69,
+      "f158_total_ab": 27.19,
+      "dual_vx": -0.7597,
+      "dual_vy": -0.2084,
+      "known_jpl_match": false,
+      "closest_known_retrograde": null
+    }
+  ],
+  "mpc_mpchecker_itf_neocp_status": "PENDING",
+  "vmag_lim": 30.0,
+  "horizons_vec_corr": "LT+S",
+  "n_jpl_second_pass_66arcmin_v30": 210
+}

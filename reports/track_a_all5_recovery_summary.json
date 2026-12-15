@@ -1,0 +1,157 @@
+[
+  {
+    "name": "Roman-K-wfi12-01",
+    "trk_sub": "ROMK03",
+    "detector": "wfi12",
+    "n_clean": 12,
+    "n_total": 12,
+    "span_hr": 12.82,
+    "rms_clean_mas": 19.15,
+    "vx_arcsec_hr": -0.9018,
+    "vy_arcsec_hr": -0.3057,
+    "ax_arcsec_hr2": 0.00286,
+    "ay_arcsec_hr2": 0.00061,
+    "filt_mags_ab": {
+      "F146": [
+        24.85,
+        0.35,
+        4
+      ],
+      "F106": [
+        25.17,
+        0.07,
+        4
+      ],
+      "F158": [
+        25.28,
+        0.08,
+        4
+      ]
+    },
+    "plot": "candidates/track_a_asteroids/Roman_K_wfi12_01_multifilter_dossier.png"
+  },
+  {
+    "name": "Roman-K-wfi02-01",
+    "trk_sub": "ROMK04",
+    "detector": "wfi02",
+    "n_clean": 13,
+    "n_total": 13,
+    "span_hr": 12.39,
+    "rms_clean_mas": 13.71,
+    "vx_arcsec_hr": 1.4909,
+    "vy_arcsec_hr": 0.261,
+    "ax_arcsec_hr2": 0.01603,
+    "ay_arcsec_hr2": 0.00361,
+    "filt_mags_ab": {
+      "F146": [
+        25.05,
+        0.04,
+        5
+      ],
+      "F106": [
+        25.0,
+        0.05,
+        4
+      ],
+      "F158": [
+        25.05,
+        0.02,
+        4
+      ]
+    },
+    "plot": "candidates/track_a_asteroids/Roman_K_wfi02_01_multifilter_dossier.png"
+  },
+  {
+    "name": "Roman-K-wfi02-02",
+    "trk_sub": "ROMK05",
+    "detector": "wfi02",
+    "n_clean": 13,
+    "n_total": 13,
+    "span_hr": 12.39,
+    "rms_clean_mas": 18.89,
+    "vx_arcsec_hr": 2.4448,
+    "vy_arcsec_hr": -1.1445,
+    "ax_arcsec_hr2": 0.02633,
+    "ay_arcsec_hr2": 0.00817,
+    "filt_mags_ab": {
+      "F146": [
+        25.66,
+        0.11,
+        5
+      ],
+      "F106": [
+        25.71,
+        0.15,
+        4
+      ],
+      "F158": [
+        25.78,
+        0.09,
+        4
+      ]
+    },
+    "plot": "candidates/track_a_asteroids/Roman_K_wfi02_02_multifilter_dossier.png"
+  },
+  {
+    "name": "Roman-K-wfi02-03",
+    "trk_sub": "ROMK06",
+    "detector": "wfi02",
+    "n_clean": 12,
+    "n_total": 13,
+    "span_hr": 12.22,
+    "rms_clean_mas": 24.54,
+    "vx_arcsec_hr": 1.9418,
+    "vy_arcsec_hr": 0.8278,
+    "ax_arcsec_hr2": 0.02501,
+    "ay_arcsec_hr2": 0.00553,
+    "filt_mags_ab": {
+      "F146": [
+        24.8,
+        0.06,
+        4
+      ],
+      "F106": [
+        24.79,
+        0.1,
+        4
+      ],
+      "F158": [
+        24.97,
+        0.04,
+        4
+      ]
+    },
+    "plot": "candidates/track_a_asteroids/Roman_K_wfi02_03_multifilter_dossier.png"
+  },
+  {
+    "name": "Roman-K-wfi11-01",
+    "trk_sub": "ROMK07",
+    "detector": "wfi11",
+    "n_clean": 11,
+    "n_total": 11,
+    "span_hr": 8.26,
+    "rms_clean_mas": 28.44,
+    "vx_arcsec_hr": 4.6223,
+    "vy_arcsec_hr": 0.3257,
+    "ax_arcsec_hr2": 0.0322,
+    "ay_arcsec_hr2": 0.00767,
+    "filt_mags_ab": {
+      "F146": [
+        25.13,
+        0.09,
+        6
+      ],
+      "F106": [
+        24.79,
+        0.07,
+        4
+      ],
+      "F158": [
+        24.66,
+        0.0,
+        1
+      ]
+    },
+    "plot": "candidates/track_a_asteroids/Roman_K_wfi11_01_multifilter_dossier.png"
+  }
+]

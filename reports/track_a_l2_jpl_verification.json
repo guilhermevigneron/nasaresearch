@@ -1,0 +1,345 @@
+[
+  {
+    "name": "Roman-K-wfi12-01",
+    "trkSub": "ROMK03",
+    "obs_time_utc": "2026-09-30T17:19:44.513Z",
+    "roman_ra_deg": 303.130652,
+    "roman_dec_deg": -19.657045,
+    "vx_arcsec_hr": -0.9018,
+    "vy_arcsec_hr": -0.3057,
+    "l2_earth_baseline_km": 1406333.3,
+    "vmag_lim": 30.0,
+    "horizons_vec_corr": "LT+S",
+    "n_jpl_second_pass_42arcmin_v30": 84,
+    "n_velocity_checked_horizons": 1,
+    "n_automated_matches": 0,
+    "match_thresholds": {
+      "sep_arcsec": 60.0,
+      "dv_arcsec_hr": 2.5
+    },
+    "closest_exact_roman_matches": [
+      {
+        "name": "(2020 KO54)",
+        "vmag": "26.3",
+        "jpl_vx": -0.9254,
+        "jpl_vy": -0.33,
+        "dv_arcsec_hr": 0.034,
+        "exact_roman_delta_au": 27.6914,
+        "exact_roman_sep_arcsec": 1616.42
+      }
+    ],
+    "mpc_mpchecker_itf_neocp_status": "PENDING"
+  },
+  {
+    "name": "Roman-K-wfi07-01",
+    "trkSub": "ROMK01",
+    "obs_time_utc": "2026-09-30T17:19:44.513Z",
+    "roman_ra_deg": 303.397157,
+    "roman_dec_deg": -20.112114,
+    "vx_arcsec_hr": 1.754,
+    "vy_arcsec_hr": -1.382,
+    "l2_earth_baseline_km": 1406333.3,
+    "vmag_lim": 30.0,
+    "horizons_vec_corr": "LT+S",
+    "n_jpl_second_pass_42arcmin_v30": 91,
+    "n_velocity_checked_horizons": 3,
+    "n_automated_matches": 0,
+    "match_thresholds": {
+      "sep_arcsec": 60.0,
+      "dv_arcsec_hr": 2.5
+    },
+    "closest_exact_roman_matches": [
+      {
+        "name": "(2018 BW45)",
+        "vmag": "23.8",
+        "jpl_vx": 3.461,
+        "jpl_vy": 0.2445,
+        "dv_arcsec_hr": 2.358,
+        "exact_roman_delta_au": 3.1392,
+        "exact_roman_sep_arcsec": 492.48
+      },
+      {
+        "name": "(2020 KO54)",
+        "vmag": "26.3",
+        "jpl_vx": -0.9254,
+        "jpl_vy": -0.33,
+        "dv_arcsec_hr": 2.879,
+        "exact_roman_delta_au": 27.6914,
+        "exact_roman_sep_arcsec": 523.17
+      },
+      {
+        "name": "(2022 BN66)",
+        "vmag": "22.9",
+        "jpl_vx": 4.707,
+        "jpl_vy": -0.9141,
+        "dv_arcsec_hr": 2.99,
+        "exact_roman_delta_au": 3.1496,
+        "exact_roman_sep_arcsec": 1369.93
+      }
+    ],
+    "mpc_mpchecker_itf_neocp_status": "PENDING"
+  },
+  {
+    "name": "Roman-K-wfi02-01",
+    "trkSub": "ROMK04",
+    "obs_time_utc": "2026-09-30T17:45:33.325Z",
+    "roman_ra_deg": 303.204733,
+    "roman_dec_deg": -19.881373,
+    "vx_arcsec_hr": 1.4909,
+    "vy_arcsec_hr": 0.261,
+    "l2_earth_baseline_km": 1406383.4,
+    "vmag_lim": 30.0,
+    "horizons_vec_corr": "LT+S",
+    "n_jpl_second_pass_42arcmin_v30": 103,
+    "n_velocity_checked_horizons": 1,
+    "n_automated_matches": 0,
+    "match_thresholds": {
+      "sep_arcsec": 60.0,
+      "dv_arcsec_hr": 2.5
+    },
+    "closest_exact_roman_matches": [
+      {
+        "name": "(2020 KO54)",
+        "vmag": "26.3",
+        "jpl_vx": -0.9239,
+        "jpl_vy": -0.3297,
+        "dv_arcsec_hr": 2.486,
+        "exact_roman_delta_au": 27.6917,
+        "exact_roman_sep_arcsec": 940.32
+      }
+    ],
+    "mpc_mpchecker_itf_neocp_status": "PENDING"
+  },
+  {
+    "name": "Roman-K-wfi02-02",
+    "trkSub": "ROMK05",
+    "obs_time_utc": "2026-09-30T17:45:33.325Z",
+    "roman_ra_deg": 303.203665,
+    "roman_dec_deg": -19.876066,
+    "vx_arcsec_hr": 2.4448,
+    "vy_arcsec_hr": -1.1445,
+    "l2_earth_baseline_km": 1406383.4,
+    "vmag_lim": 30.0,
+    "horizons_vec_corr": "LT+S",
+    "n_jpl_second_pass_42arcmin_v30": 103,
+    "n_velocity_checked_horizons": 3,
+    "n_automated_matches": 0,
+    "match_thresholds": {
+      "sep_arcsec": 60.0,
+      "dv_arcsec_hr": 2.5
+    },
+    "closest_exact_roman_matches": [
+      {
+        "name": "689346 (2013 FW33)",
+        "vmag": "23.2",
+        "jpl_vx": 4.869,
+        "jpl_vy": 0.1681,
+        "dv_arcsec_hr": 2.757,
+        "exact_roman_delta_au": 2.9816,
+        "exact_roman_sep_arcsec": 352.0
+      },
+      {
+        "name": "(2008 AA16)",
+        "vmag": "23.6",
+        "jpl_vx": 4.259,
+        "jpl_vy": -3.018,
+        "dv_arcsec_hr": 2.608,
+        "exact_roman_delta_au": 3.0406,
+        "exact_roman_sep_arcsec": 917.89
+      },
+      {
+        "name": "(2011 CN107)",
+        "vmag": "24.3",
+        "jpl_vx": 4.661,
+        "jpl_vy": 0.06436,
+        "dv_arcsec_hr": 2.524,
+        "exact_roman_delta_au": 2.5124,
+        "exact_roman_sep_arcsec": 1152.09
+      }
+    ],
+    "mpc_mpchecker_itf_neocp_status": "PENDING"
+  },
+  {
+    "name": "Roman-K-wfi04-01",
+    "trkSub": "ROMK02",
+    "obs_time_utc": "2026-09-30T17:40:23.563Z",
+    "roman_ra_deg": 303.263503,
+    "roman_dec_deg": -20.017874,
+    "vx_arcsec_hr": 3.816,
+    "vy_arcsec_hr": -0.06,
+    "l2_earth_baseline_km": 1406223.9,
+    "vmag_lim": 30.0,
+    "horizons_vec_corr": "LT+S",
+    "n_jpl_second_pass_42arcmin_v30": 93,
+    "n_velocity_checked_horizons": 10,
+    "n_automated_matches": 0,
+    "match_thresholds": {
+      "sep_arcsec": 60.0,
+      "dv_arcsec_hr": 2.5
+    },
+    "closest_exact_roman_matches": [
+      {
+        "name": "(2019 SC109)",
+        "vmag": "23.0",
+        "jpl_vx": 5.707,
+        "jpl_vy": 2.129,
+        "dv_arcsec_hr": 2.893,
+        "exact_roman_delta_au": 2.9371,
+        "exact_roman_sep_arcsec": 691.01
+      },
+      {
+        "name": "689346 (2013 FW33)",
+        "vmag": "23.2",
+        "jpl_vx": 4.866,
+        "jpl_vy": 0.1675,
+        "dv_arcsec_hr": 1.074,
+        "exact_roman_delta_au": 2.9816,
+        "exact_roman_sep_arcsec": 697.18
+      },
+      {
+        "name": "(2018 BW45)",
+        "vmag": "23.8",
+        "jpl_vx": 3.47,
+        "jpl_vy": 0.2468,
+        "dv_arcsec_hr": 0.462,
+        "exact_roman_delta_au": 3.1394,
+        "exact_roman_sep_arcsec": 961.07
+      },
+      {
+        "name": "(2008 AA16)",
+        "vmag": "23.6",
+        "jpl_vx": 4.256,
+        "jpl_vy": -3.019,
+        "dv_arcsec_hr": 2.992,
+        "exact_roman_delta_au": 3.0405,
+        "exact_roman_sep_arcsec": 978.94
+      },
+      {
+        "name": "663906 (2007 XE64)",
+        "vmag": "22.8",
+        "jpl_vx": 6.69,
+        "jpl_vy": 2.44,
+        "dv_arcsec_hr": 3.809,
+        "exact_roman_delta_au": 2.5407,
+        "exact_roman_sep_arcsec": 1010.74
+      }
+    ],
+    "mpc_mpchecker_itf_neocp_status": "PENDING"
+  },
+  {
+    "name": "Roman-K-wfi02-03",
+    "trkSub": "ROMK06",
+    "obs_time_utc": "2026-09-30T17:55:52.850Z",
+    "roman_ra_deg": 303.188116,
+    "roman_dec_deg": -19.780175,
+    "vx_arcsec_hr": 1.9418,
+    "vy_arcsec_hr": 0.8278,
+    "l2_earth_baseline_km": 1406702.7,
+    "vmag_lim": 30.0,
+    "horizons_vec_corr": "LT+S",
+    "n_jpl_second_pass_42arcmin_v30": 100,
+    "n_velocity_checked_horizons": 3,
+    "n_automated_matches": 0,
+    "match_thresholds": {
+      "sep_arcsec": 60.0,
+      "dv_arcsec_hr": 2.5
+    },
+    "closest_exact_roman_matches": [
+      {
+        "name": "689346 (2013 FW33)",
+        "vmag": "23.2",
+        "jpl_vx": 4.874,
+        "jpl_vy": 0.1693,
+        "dv_arcsec_hr": 3.005,
+        "exact_roman_delta_au": 2.9817,
+        "exact_roman_sep_arcsec": 393.05
+      },
+      {
+        "name": "(2011 CN107)",
+        "vmag": "24.3",
+        "jpl_vx": 4.667,
+        "jpl_vy": 0.06572,
+        "dv_arcsec_hr": 2.83,
+        "exact_roman_delta_au": 2.5125,
+        "exact_roman_sep_arcsec": 850.92
+      },
+      {
+        "name": "(2020 KO54)",
+        "vmag": "26.3",
+        "jpl_vx": -0.9233,
+        "jpl_vy": -0.3295,
+        "dv_arcsec_hr": 3.09,
+        "exact_roman_delta_au": 27.6918,
+        "exact_roman_sep_arcsec": 1173.72
+      }
+    ],
+    "mpc_mpchecker_itf_neocp_status": "PENDING"
+  },
+  {
+    "name": "Roman-K-wfi11-01",
+    "trkSub": "ROMK07",
+    "obs_time_utc": "2026-09-30T17:50:43.088Z",
+    "roman_ra_deg": 303.119674,
+    "roman_dec_deg": -19.83826,
+    "vx_arcsec_hr": 4.6203,
+    "vy_arcsec_hr": 0.3267,
+    "l2_earth_baseline_km": 1406543.0,
+    "vmag_lim": 30.0,
+    "horizons_vec_corr": "LT+S",
+    "n_jpl_second_pass_42arcmin_v30": 102,
+    "n_velocity_checked_horizons": 7,
+    "n_automated_matches": 0,
+    "match_thresholds": {
+      "sep_arcsec": 60.0,
+      "dv_arcsec_hr": 2.5
+    },
+    "closest_exact_roman_matches": [
+      {
+        "name": "689346 (2013 FW33)",
+        "vmag": "23.2",
+        "jpl_vx": 4.871,
+        "jpl_vy": 0.1687,
+        "dv_arcsec_hr": 0.296,
+        "exact_roman_delta_au": 2.9816,
+        "exact_roman_sep_arcsec": 589.3
+      },
+      {
+        "name": "(2022 UQ134)",
+        "vmag": "23.5",
+        "jpl_vx": 7.472,
+        "jpl_vy": -0.4239,
+        "dv_arcsec_hr": 2.949,
+        "exact_roman_delta_au": 2.5965,
+        "exact_roman_sep_arcsec": 763.79
+      },
+      {
+        "name": "(2011 CN107)",
+        "vmag": "24.3",
+        "jpl_vx": 4.664,
+        "jpl_vy": 0.06504,
+        "dv_arcsec_hr": 0.265,
+        "exact_roman_delta_au": 2.5124,
+        "exact_roman_sep_arcsec": 892.61
+      },
+      {
+        "name": "(2019 SC109)",
+        "vmag": "23.0",
+        "jpl_vx": 5.712,
+        "jpl_vy": 2.13,
+        "dv_arcsec_hr": 2.108,
+        "exact_roman_delta_au": 2.9372,
+        "exact_roman_sep_arcsec": 917.36
+      },
+      {
+        "name": "(2015 TZ490)",
+        "vmag": "23.9",
+        "jpl_vx": 7.599,
+        "jpl_vy": 1.15,
+        "dv_arcsec_hr": 3.09,
+        "exact_roman_delta_au": 2.4163,
+        "exact_roman_sep_arcsec": 1156.53
+      }
+    ],
+    "mpc_mpchecker_itf_neocp_status": "PENDING"
+  }
+]

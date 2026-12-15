@@ -1,0 +1,188 @@
+{
+  "detector": "wfi12",
+  "scope_note": "End-to-end dual-filter (F158 discovery + split-half -> F106 cross-filter confirmation) empirical-PSF completeness on wfi12 assuming neutral Y-H=0 (excludes human visual vetting).",
+  "empirical_psf_n_stars": {
+    "F158": 626,
+    "F106": 584
+  },
+  "match_tolerance": {
+    "pos_px": 2.5,
+    "vel_arcsec_hr": 0.09
+  },
+  "velocity_box_injected": {
+    "vx": [
+      -1.45,
+      -0.25
+    ],
+    "vy": [
+      -0.55,
+      0.15
+    ]
+  },
+  "null_test_5_scrambles": {
+    "n_scrambles": 5,
+    "total_moving_peaks_vx_le_m0p30": 0,
+    "upper_limit_95cl_per_detector": 0.6,
+    "caveat": "Time-scrambling tests non-stationary false alarms only, not detector-fixed artifacts.",
+    "runs": [
+      {
+        "run": 1,
+        "n_total": 0,
+        "n_moving_vx_le_m0p30": 0
+      },
+      {
+        "run": 2,
+        "n_total": 0,
+        "n_moving_vx_le_m0p30": 0
+      },
+      {
+        "run": 3,
+        "n_total": 0,
+        "n_moving_vx_le_m0p30": 0
+      },
+      {
+        "run": 4,
+        "n_total": 0,
+        "n_moving_vx_le_m0p30": 0
+      },
+      {
+        "run": 5,
+        "n_total": 0,
+        "n_moving_vx_le_m0p30": 0
+      }
+    ]
+  },
+  "stage1_f158_completeness": {
+    "25.0": {
+      "n_injected": 25,
+      "n_recovered": 24,
+      "completeness": 0.96,
+      "wilson_ci68": [
+        0.9,
+        0.985
+      ]
+    },
+    "25.5": {
+      "n_injected": 25,
+      "n_recovered": 24,
+      "completeness": 0.96,
+      "wilson_ci68": [
+        0.9,
+        0.985
+      ]
+    },
+    "26.0": {
+      "n_injected": 25,
+      "n_recovered": 22,
+      "completeness": 0.88,
+      "wilson_ci68": [
+        0.8,
+        0.931
+      ]
+    },
+    "26.5": {
+      "n_injected": 25,
+      "n_recovered": 22,
+      "completeness": 0.88,
+      "wilson_ci68": [
+        0.8,
+        0.931
+      ]
+    },
+    "27.0": {
+      "n_injected": 25,
+      "n_recovered": 19,
+      "completeness": 0.76,
+      "wilson_ci68": [
+        0.666,
+        0.834
+      ]
+    },
+    "27.5": {
+      "n_injected": 25,
+      "n_recovered": 2,
+      "completeness": 0.08,
+      "wilson_ci68": [
+        0.041,
+        0.152
+      ]
+    },
+    "28.0": {
+      "n_injected": 25,
+      "n_recovered": 0,
+      "completeness": 0.0,
+      "wilson_ci68": [
+        0.0,
+        0.038
+      ]
+    }
+  },
+  "end_to_end_dual_filter_completeness": {
+    "25.0": {
+      "n_injected": 25,
+      "n_confirmed": 24,
+      "completeness": 0.96,
+      "wilson_ci68": [
+        0.9,
+        0.985
+      ]
+    },
+    "25.5": {
+      "n_injected": 25,
+      "n_confirmed": 23,
+      "completeness": 0.92,
+      "wilson_ci68": [
+        0.848,
+        0.959
+      ]
+    },
+    "26.0": {
+      "n_injected": 25,
+      "n_confirmed": 22,
+      "completeness": 0.88,
+      "wilson_ci68": [
+        0.8,
+        0.931
+      ]
+    },
+    "26.5": {
+      "n_injected": 25,
+      "n_confirmed": 20,
+      "completeness": 0.8,
+      "wilson_ci68": [
+        0.709,
+        0.868
+      ]
+    },
+    "27.0": {
+      "n_injected": 25,
+      "n_confirmed": 15,
+      "completeness": 0.6,
+      "wilson_ci68": [
+        0.5,
+        0.692
+      ]
+    },
+    "27.5": {
+      "n_injected": 25,
+      "n_confirmed": 1,
+      "completeness": 0.04,
+      "wilson_ci68": [
+        0.015,
+        0.1
+      ]
+    },
+    "28.0": {
+      "n_injected": 25,
+      "n_confirmed": 0,
+      "completeness": 0.0,
+      "wilson_ci68": [
+        0.0,
+        0.038
+      ]
+    }
+  },
+  "m50_stage1_f158_ab": 27.19,
+  "m50_end_to_end_dual_ab": 27.09,
+  "wall_sec": 199.0
+}
